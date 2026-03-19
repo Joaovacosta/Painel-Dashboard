@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduStock - Gestão de Inventário</title>
+    <!-- O caminho agora aponta para a pasta css/ -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+    <div class="container">
+        <!-- Barra Lateral (Sidebar) -->
+        <aside class="sidebar">
+            <div class="logo">
+                <div class="logo-icon">E</div>
+                <span>EduStock</span>
+            </div>
+            <nav>
+                <ul>
+                    <li class="active"><a href="#">Painel</a></li>
+                    <li><a href="#">Inventário</a></li>
+                    <li><a href="#">Relatórios</a></li>
+                    <li><a href="#">Configurações</a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="#">Central de Ajuda</a>
+            </div>
+        </aside>
+
+        <!-- Conteúdo Principal -->
+        <main class="main-content">
+            <!-- Cabeçalho Superior -->
+            <header class="top-header">
+                <div class="search-bar">
+                    <input type="text" placeholder="Pesquisar inventário...">
+                </div>
+                <div class="user-profile">
+                    <div class="user-info">
+                        <span class="user-name">Administrador</span>
+                        <span class="user-role">Academia Santa Maria</span>
+                    </div>
+                    <div class="user-avatar"></div>
+                </div>
+            </header>
+
+            <!-- Seção de Visão Geral (Hero) -->
+            <section class="overview">
+                <div class="section-header">
+                    <div>
+                        <h1>Visão Geral do Inventário</h1>
+                        <p>Acompanhe e gerencie os ativos físicos do campus em todos os departamentos.</p>
+                    </div>
+                    <button class="btn-add">+ Adicionar Novo Item</button>
+                </div>
+
+                <!-- Cards de Estatísticas -->
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon blue">📦</div>
+                        <div class="stat-details">
+                            <span class="stat-label">Total de Ativos</span>
+                            <span class="stat-value">2,840</span>
+                        </div>
+                        <span class="stat-change positive">+12%</span>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon green">📅</div>
+                        <div class="stat-details">
+                            <span class="stat-label">Itens em Uso</span>
+                            <span class="stat-value">2,156</span>
+                        </div>
+                        <span class="stat-period">Semestre Atual</span>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon red">🔧</div>
+                        <div class="stat-details">
+                            <span class="stat-label">Necessita Reparo</span>
+                            <span class="stat-value">42</span>
+                        </div>
+                        <span class="stat-badge red">Alta Prioridade</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tabela de Ativos -->
+            <section class="assets-list">
+                <div class="table-controls">
+                    <div class="tabs">
+                        <button class="tab active">Todos</button>
+                        <button class="tab">Mobiliário</button>
+                        <button class="tab">Tecnologia</button>
+                    </div>
+                    <div class="actions">
+                        <button class="btn-outline">Filtrar</button>
+                        <button class="btn-outline">Exportar</button>
+                    </div>
+                </div>
+
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>NOME DO ITEM</th>
+                            <th>CATEGORIA</th>
+                            <th>QUANTIDADE</th>
+                            <th>STATUS</th>
+                            <th>AÇÕES</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <div class="item-cell">
+                                    <div class="item-icon">🪑</div>
+                                    <div>
+                                        <div class="item-name">Ergonomic Chair</div>
+                                        <div class="item-id">ID: FUR-001-2024</div>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>Mobiliário</td>
+                            <td>124</td>
+                            <td><span class="status-badge success">Disponível</span></td>
+                            <td><button class="btn-more">...</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+                
+                <div class="table-footer">
+                    <span>Mostrando 1 a 4 de 2.840 resultados</span>
+                    <div class="pagination">
+                        <button class="btn-text">Anterior</button>
+                        <button class="btn-text">Próximo</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

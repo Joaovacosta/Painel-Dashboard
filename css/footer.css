@@ -1,0 +1,30 @@
+/* RODAPÉS */
+.sidebar-footer {
+    margin-top: auto;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+.sidebar-footer a {
+    color: var(--text-light);
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.sidebar-footer a:hover {
+    color: var(--primary-red);
+}
+
+.table-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 24px;
+    font-size: 0.85rem;
+    color: var(--text-light);
+}
+
+.pagination {
+    display: flex;
+    gap: 16px;
+}
